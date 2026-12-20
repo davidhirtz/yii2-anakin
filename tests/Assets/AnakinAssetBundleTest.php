@@ -93,7 +93,6 @@ class AnakinAssetBundleTest extends TestCase
      */
     private function createBundle(string $class = AnakinAssetBundle::class): AnakinAssetBundle
     {
-        /** @var AnakinAssetBundle $bundle */
         $bundle = Yii::createObject($class);
         return $bundle;
     }
